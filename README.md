@@ -4,7 +4,7 @@ File caching bypasses for Super Mario Bros. Wonder
 
 ## Features
 - [X] Force-reload files in the `BancMapUnit/` folder
-- [ ] Force-reload any `.bgyml` file~~
+- [ ] Force-reload any `.bgyml` file
 - [X] Replace all baked level collisions (`.bphsc`) with a single file.
 
 ## Supported Versions
